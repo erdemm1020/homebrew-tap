@@ -1,7 +1,6 @@
 class Rcode < Formula
   desc "Small and fast terminal code editor"
   homepage "https://github.com/erdemm1020/rcode"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
