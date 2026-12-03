@@ -5,25 +5,25 @@ class Rcode < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/erdemm1020/rcode/releases/download/v0.3.0/rcode-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "36233ba626a187a2ada292e9086aad9ebeeb31681ffcc64bbc95007c6d8c4cfd"
+      url "https://github.com/erdemm1020/rcode/releases/download/v0.4.0/rcode-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "672753a761469ab5377af9db5a081ebe62e0e40eadeeabd3ef48fbaae45af3d0"
     end
 
     on_intel do
-      url "https://github.com/erdemm1020/rcode/releases/download/v0.3.0/rcode-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c4d88278b6ecc7c5e47a8ce4b6fe1332ccca2886f1df40ec978d1709a6df5643"
+      url "https://github.com/erdemm1020/rcode/releases/download/v0.4.0/rcode-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e38a2776237bb2a3e071e28788579e627a150eb69126734cec6661e288d4d20e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/erdemm1020/rcode/releases/download/v0.3.0/rcode-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "45328fa2405ac5d17e640f191210b9bf15ea01e2fe6fc80b6081c398f3f76284"
+      url "https://github.com/erdemm1020/rcode/releases/download/v0.4.0/rcode-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6c8dffc6ddbaab9f9f6106403a46cee049ad82652b46c65e659b60cd5885f4da"
     end
 
     on_intel do
-      url "https://github.com/erdemm1020/rcode/releases/download/v0.3.0/rcode-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dcb52b079d9f50694e97d0fbec1e5285b3c059adad16938ce276d4273a91a414"
+      url "https://github.com/erdemm1020/rcode/releases/download/v0.4.0/rcode-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6868670c686e67f3742889dd3fe5e3105506d686eeb0477ed9fd99f3fd872321"
     end
   end
 
